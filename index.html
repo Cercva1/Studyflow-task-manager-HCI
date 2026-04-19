@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StudyFlow - Home</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="home">
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-badge">S</span>
+        <span>StudyFlow</span>
+      </a>
+      <div class="nav-links">
+        <a class="nav-link" data-page="home" href="index.html">Home</a>
+        <a class="nav-link" data-page="tasks" href="tasks.html">Tasks</a>
+        <a class="nav-link" data-page="details" href="task-details.html">Task Details</a>
+        <a class="nav-link" data-page="settings" href="settings.html">Settings</a>
+      </div>
+    </div>
+  </nav>
+  
+<header class="hero">
+  <div class="container hero-grid">
+    <div class="hero-card">
+      <span class="kicker">Student productivity prototype</span>
+      <h1>Organize your study tasks with a clean, user-friendly interface.</h1>
+      <p class="lead">StudyFlow is a small HCI-focused website prototype designed to help students navigate tasks quickly, receive immediate feedback, and avoid common usability frustrations.</p>
+      <div class="btns">
+        <a class="btn btn-primary" href="tasks.html">View Tasks</a>
+        <a class="btn btn-secondary" href="#principles">See HCI Features</a>
+      </div>
+    </div>
+    <div class="panel" style="padding:24px">
+      <h3>Today at a glance</h3>
+      <div class="stats" id="homeStats">
+        <div class="stat">
+          <div class="muted small">Pending tasks</div>
+          <div class="num">7</div>
+        </div>
+        <div class="stat">
+          <div class="muted small">Urgent</div>
+          <div class="num">2</div>
+        </div>
+        <div class="stat">
+          <div class="muted small">Completed</div>
+          <div class="num">14</div>
+        </div>
+      </div>
+      <div class="help" style="margin-top:16px">Tip: Use the top navigation bar to move between pages. The active page is always highlighted.</div>
+    </div>
+  </div>
+</header>
+
+<section class="section">
+  <div class="container grid-3">
+    <div class="card">
+      <div class="icon-circle">↗</div>
+      <h3>Clear navigation</h3>
+      <p class="muted">A simple top menu provides direct access to all core pages and helps users avoid getting lost.</p>
+    </div>
+    <div class="card">
+      <div class="icon-circle">✓</div>
+      <h3>Fast feedback</h3>
+      <p class="muted">Hover states, status tags, and success messages make the interface feel responsive and clear.</p>
+    </div>
+    <div class="card">
+      <div class="icon-circle">⚙</div>
+      <h3>User control</h3>
+      <p class="muted">Back, home, and settings options support user freedom and reduce frustration.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="principles">
+  <div class="container grid-2">
+    <div class="card">
+      <h2>Implemented HCI principles</h2>
+      <ul class="list">
+        <li>Logical information architecture</li>
+        <li>Clear visual hierarchy</li>
+        <li>Immediate user feedback</li>
+        <li>Error prevention in forms</li>
+        <li>Consistency across pages</li>
+        <li>Affordance through obvious controls</li>
+        <li>Accessibility through contrast and spacing</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h2>Main pages</h2>
+      <div class="table-like">
+        <div class="row"><strong>Home</strong><span class="muted">Overview</span><span class="tag progress">Entry</span><span><a href="index.html">Open</a></span></div>
+        <div class="row"><strong>Tasks</strong><span class="muted">List + form</span><span class="tag urgent">Interactive</span><span><a href="tasks.html">Open</a></span></div>
+        <div class="row"><strong>Task Details</strong><span class="muted">Depth level 2</span><span class="tag done">Navigation</span><span><a href="task-details.html">Open</a></span></div>
+        <div class="row"><strong>Settings</strong><span class="muted">Preferences</span><span class="tag progress">Control</span><span><a href="settings.html">Open</a></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <footer class="footer">
+    <div class="container">StudyFlow prototype for Human-Computer Interaction Practical Work No. 2.</div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

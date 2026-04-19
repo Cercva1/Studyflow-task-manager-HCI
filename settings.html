@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StudyFlow - Settings</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="settings">
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-badge">S</span>
+        <span>StudyFlow</span>
+      </a>
+      <div class="nav-links">
+        <a class="nav-link" data-page="home" href="index.html">Home</a>
+        <a class="nav-link" data-page="tasks" href="tasks.html">Tasks</a>
+        <a class="nav-link" data-page="details" href="task-details.html">Task Details</a>
+        <a class="nav-link" data-page="settings" href="settings.html">Settings</a>
+      </div>
+    </div>
+  </nav>
+  
+<section class="page-head">
+  <div class="container">
+    <h1>Settings</h1>
+    <p class="muted">User preferences page with clear controls and visible affordance.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container grid-2">
+    <div class="settings-card card">
+      <h2>Preferences</h2>
+
+      <div class="toggle-row">
+        <div>
+          <strong>High contrast view</strong>
+          <div class="muted small">Supports readability and visibility.</div>
+        </div>
+        <label class="switch">
+          <input id="themeToggle" type="checkbox" checked />
+          <span class="slider"></span>
+        </label>
+      </div>
+
+      <div class="toggle-row">
+        <div>
+          <strong>Email reminders</strong>
+          <div class="muted small">Keeps users informed about deadlines.</div>
+        </div>
+        <label class="switch">
+          <input type="checkbox" checked />
+          <span class="slider"></span>
+        </label>
+      </div>
+
+      <div class="toggle-row" style="border-bottom:none">
+        <div>
+          <strong>Compact task view</strong>
+          <div class="muted small">Improves efficiency for experienced users.</div>
+        </div>
+        <label class="switch">
+          <input type="checkbox" />
+          <span class="slider"></span>
+        </label>
+      </div>
+    </div>
+
+    <div class="settings-card card">
+      <h2>Shortcut help</h2>
+      <p class="muted">Efficiency can be improved through shortcuts and visible hints.</p>
+      <div class="table-like">
+        <div class="row"><strong>Open tasks</strong><span class="kbd">Alt</span><span class="kbd">T</span><span class="muted">Quick navigation</span></div>
+        <div class="row"><strong>Go home</strong><span class="kbd">Alt</span><span class="kbd">H</span><span class="muted">Recovery action</span></div>
+        <div class="row"><strong>Search tasks</strong><span class="kbd">Ctrl</span><span class="kbd">F</span><span class="muted">Efficiency support</span></div>
+      </div>
+
+      <div class="btns" style="margin-top:18px">
+        <a class="btn btn-primary" href="index.html">Home</a>
+        <a class="btn btn-secondary" href="tasks.html">Tasks</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <footer class="footer">
+    <div class="container">StudyFlow prototype for Human-Computer Interaction Practical Work No. 2.</div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

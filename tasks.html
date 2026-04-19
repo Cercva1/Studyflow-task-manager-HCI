@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StudyFlow - Tasks</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="tasks">
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-badge">S</span>
+        <span>StudyFlow</span>
+      </a>
+      <div class="nav-links">
+        <a class="nav-link" data-page="home" href="index.html">Home</a>
+        <a class="nav-link" data-page="tasks" href="tasks.html">Tasks</a>
+        <a class="nav-link" data-page="details" href="task-details.html">Task Details</a>
+        <a class="nav-link" data-page="settings" href="settings.html">Settings</a>
+      </div>
+    </div>
+  </nav>
+
+<section class="page-head">
+  <div class="container">
+    <h1>Tasks</h1>
+    <p class="muted">Browse tasks, filter by status, add a new task, and mark work as completed.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container grid-2">
+    <div class="card">
+      <div class="toolbar">
+        <input id="taskSearch" class="search" placeholder="Search tasks..." />
+      </div>
+      <div class="toolbar" style="margin-top:12px">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="urgent">Urgent</button>
+        <button class="filter-btn" data-filter="progress">In Progress</button>
+        <button class="filter-btn" data-filter="done">Completed</button>
+      </div>
+
+      <div id="tasksContainer" class="tasks-grid"></div>
+    </div>
+
+    <div class="card">
+      <h2>Add a new task</h2>
+      <p class="muted">This form now really saves the task in the browser and shows it in the list immediately.</p>
+      <form id="taskForm">
+        <div class="form-grid">
+          <div>
+            <label for="taskTitle">Task title</label>
+            <input id="taskTitle" class="input" required placeholder="Example: Finish presentation slides" />
+          </div>
+          <div>
+            <label for="taskCourse">Course</label>
+            <input id="taskCourse" class="input" required placeholder="Example: Human-Computer Interaction" />
+          </div>
+          <div>
+            <label for="taskDeadline">Deadline</label>
+            <input id="taskDeadline" class="input" type="date" required />
+          </div>
+          <div>
+            <label for="taskStatus">Status</label>
+            <select id="taskStatus" required>
+              <option value="">Choose status</option>
+              <option value="urgent">Urgent</option>
+              <option value="progress">In Progress</option>
+              <option value="done">Completed</option>
+            </select>
+          </div>
+        </div>
+        <div style="margin-top:14px">
+          <label for="taskDescription">Description</label>
+          <textarea id="taskDescription" rows="5" required placeholder="Add short task details..."></textarea>
+        </div>
+        <div class="btns">
+          <button id="submitBtn" class="btn btn-primary" type="submit">Save Task</button>
+          <button class="btn btn-secondary" type="reset">Cancel</button>
+        </div>
+      </form>
+      <div id="successNotice" class="notice">Task saved successfully.</div>
+    </div>
+  </div>
+</section>
+
+  <footer class="footer">
+    <div class="container">StudyFlow prototype for Human-Computer Interaction Practical Work No. 2.</div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

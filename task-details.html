@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StudyFlow - Task Details</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="details">
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-badge">S</span>
+        <span>StudyFlow</span>
+      </a>
+      <div class="nav-links">
+        <a class="nav-link" data-page="home" href="index.html">Home</a>
+        <a class="nav-link" data-page="tasks" href="tasks.html">Tasks</a>
+        <a class="nav-link" data-page="details" href="task-details.html">Task Details</a>
+        <a class="nav-link" data-page="settings" href="settings.html">Settings</a>
+      </div>
+    </div>
+  </nav>
+
+<section class="page-head">
+  <div class="container">
+    <div class="breadcrumbs">
+      <a href="index.html">Home</a> / <a href="tasks.html">Tasks</a> / <span>Task Details</span>
+    </div>
+    <h1>Task Details</h1>
+    <p class="muted">This page now opens real task information and lets you tick checklist items.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container detail-wrap">
+    <div class="hero-card detail-box">
+      <span id="detailBadge" class="tag urgent">Urgent</span>
+      <h2 id="detailTitle" style="margin-top:14px">Task title</h2>
+      <p id="detailDescription" class="lead">Task description</p>
+
+      <div class="kv"><strong>Course</strong><span id="detailCourse"></span></div>
+      <div class="kv"><strong>Deadline</strong><span id="detailDeadline"></span></div>
+      <div class="kv"><strong>Priority</strong><span id="detailPriority"></span></div>
+      <div class="kv"><strong>Assigned tools</strong><span id="detailTools"></span></div>
+
+      <label class="task-check-toggle big-toggle">
+        <input id="detailCompleteToggle" type="checkbox" />
+        <span>Mark whole task as completed</span>
+      </label>
+
+      <div class="btns">
+        <a class="btn btn-primary" href="tasks.html">Back to Tasks</a>
+        <a class="btn btn-secondary" href="index.html">Go Home</a>
+      </div>
+    </div>
+
+    <div class="panel detail-box">
+      <h3>Checklist</h3>
+      <div id="detailChecklist" class="checklist"></div>
+      <div id="detailNotice" class="help" style="margin-top:14px"></div>
+    </div>
+  </div>
+</section>
+
+  <footer class="footer">
+    <div class="container">StudyFlow prototype for Human-Computer Interaction Practical Work No. 2.</div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
